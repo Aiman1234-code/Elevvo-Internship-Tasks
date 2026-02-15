@@ -1,0 +1,182 @@
+/* Global RESET & Box Sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  min-height: 100vh;
+  /* Professional blue gradient background */
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #1e293b;
+  line-height: 1.6;
+  padding: 16px;
+  /* Reduced padding */
+}
+
+/* Container Wrapper */
+.container {
+  width: 55%;
+  max-width: 460px;
+  /* Tighter max-width */
+  padding: 0;
+  /* Removed extra padding */
+}
+
+/* Card Component (Form Box) */
+.form-box {
+  background: #ffffff;
+  width: 85%;
+  padding: 32px;
+  /* Reduced from 40px */
+  border-radius: 12px;
+  /* Slightly smaller radius */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2),
+    0 10px 10px -5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Header Styles */
+.form-box h2 {
+  text-align: center;
+  color: #1e40af;
+  /* Deep blue */
+  margin-bottom: 6px;
+  /* Reduced spacing */
+  font-weight: 700;
+  font-size: 1.65rem;
+  /* Slightly smaller */
+  letter-spacing: -0.025em;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #64748b;
+  margin-bottom: 24px;
+  /* Reduced from 32px */
+}
+
+/* Input Group Layout */
+.input-group {
+  margin-bottom: 3px;
+  /* Reduced from 24px */
+  position: relative;
+}
+
+/* Label Styling */
+.input-group label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 6px;
+  /* Reduced from 8px */
+}
+
+/* Input & Textarea Styling */
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  /* Reduced padding */
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  background-color: #f8fafc;
+  font-size: 0.9rem;
+  color: #1e293b;
+  transition: all 0.2s ease-in-out;
+  outline: none;
+  font-family: inherit;
+}
+
+.input-group textarea {
+  resize: vertical;
+  min-height: 100px;
+  /* Reduced from 120px */
+}
+
+/* Focus State */
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #3b82f6;
+  /* Blue-500 */
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  /* Blue focus ring */
+}
+
+/* Error State Logic */
+.input-group input.error-border,
+.input-group textarea.error-border {
+  border-color: #ef4444;
+  background-color: #fef2f2;
+}
+
+/* Button Styling */
+button {
+  width: 100%;
+  padding: 12px;
+  /* Reduced from 14px */
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  /* Blue gradient */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.3);
+  margin-top: 6px;
+  /* Added small top margin */
+}
+
+button:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.4);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Error Message Text */
+.error {
+  display: block;
+  color: #ef4444;
+  font-size: 0.75rem;
+  margin-top: 4px;
+  /* Reduced from 6px */
+  min-height: 16px;
+  /* Reduced from 18px */
+  font-weight: 500;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 640px) {
+  body {
+    padding: 12px;
+  }
+
+  .form-box {
+    padding: 24px;
+    /* Reduced mobile padding */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.15);
+  }
+
+  .form-box h2 {
+    font-size: 1.5rem;
+  }
+
+  .input-group {
+    margin-bottom: 16px;
+  }
+}
